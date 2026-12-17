@@ -2,7 +2,17 @@
 
 **Date**: 2026-12-17  
 **Environment**: `gym-os-dev` (`tjerwtdenkdojzwkufxs`)  
-**Release Verdict**: **READY FOR CONTROLLED PILOT UAT** (Core V1 financial, PT, reporting, backup/restore v2, Support Centre/Mode, and role isolation verified; live WhatsApp/Razorpay deferred; 2 manual mailbox/Super Admin browser checks remaining)
+**Release Verdict**: **CONTROLLED PILOT UAT** (Core V1 financial, PT, reporting, backup/restore v2, Support Centre/Mode, and role isolation verified; live WhatsApp/Razorpay deferred; 4 release gates remaining)
+
+## Manual UAT Completed (2026-12-18)
+- **Fresh Owner Onboarding**: **8/8 PASS**
+- **Support Centre & Live Revocation**: **7/7 PASS**
+
+## Outstanding Production Release Gates
+- Populated PT and commission backup restoration.
+- Approved Support Mode API restrictions and server-side expiry verification.
+- Concurrent payment submission approval runtime test.
+- Review of remaining lint warnings.
 
 ## 1. Newly Verified Scenarios (`scripts/verify_release_edge_cases.mjs`)
 - `overpaymentRejected`: **PASS** (`true` — `record_pt_payment` rejects amounts exceeding `balance_paise`)

@@ -66,3 +66,14 @@
   5. Implement required changes.
   6. Execute targeted tests and investigate/fix confirmed failures (up to 3 attempts).
   7. Verify final results and update `docs/PRODUCTION_READINESS.md`.
+
+## 7. Git & Repository Management Standards
+- Never perform routine feature development directly on `main`.
+- Start `feature/*` and `fix/*` branches from `develop`.
+- Keep commits focused and descriptive; inspect diffs before committing.
+- Never commit credentials, `.env.local`, or sensitive customer information.
+- Run relevant tests, `typecheck`, `lint`, and `build` before merging.
+- Merge completed features into `develop` for integration testing; promote `develop` to `main` only after acceptance and explicit release approval.
+- Never force push or rewrite shared history without approval.
+- Keep database migrations version-controlled; never apply development migrations to production automatically.
+- Record release blockers and acceptance evidence accurately and preserve rollback capability.
