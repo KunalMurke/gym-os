@@ -1,0 +1,19 @@
+{
+  "skills": {
+    "prd": {
+      "commit": "6c53cb0b831ebe8739c6a003e22af14902d8b0b5",
+      "computedHash": "865dfcf3934d0eaa2053918ae310accc13b5d5481614d3a615333e47effd47bd",
+      "skillPath": "skills/prd/SKILL.md",
+      "source": "snarktank/ralph",
+      "sourceType": "github"
+    },
+    "ralph": {
+      "commit": "6c53cb0b831ebe8739c6a003e22af14902d8b0b5",
+      "computedHash": "5fe2fb999e2bdd41067ef48000c1918ff50b67c0e9d9ce2c3d10664d84cb6d36",
+      "skillPath": "skills/ralph/SKILL.md",
+      "source": "snarktank/ralph",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}

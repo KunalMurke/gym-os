@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "supabase-gym-os": {
+      "serverUrl": "https://mcp.supabase.com/mcp?project_ref=tjerwtdenkdojzwkufxs"
+    }
+  }
+}
